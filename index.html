@@ -194,16 +194,20 @@ footer{margin-top:50px;padding-top:20px;border-top:1px solid var(--line);color:v
   <a href="#far">10. What you can build (FAR)</a>
   <a href="#cc">11. Completion certificate</a>
   <a href="#rera">12. UP RERA</a>
+  <div class="grp">Deals and money</div>
+  <a href="#deals">13. JVs and JDAs</a>
+  <a href="#theka">14. Theka with material</a>
+  <a href="#investors">15. Project investors</a>
   <div class="grp">Reference</div>
-  <a href="#faq">13. 50 questions for your CA</a>
-  <a href="#sources">14. Sources and limits</a>
+  <a href="#faq">16. 50 questions for your CA</a>
+  <a href="#sources">17. Sources and limits</a>
 </nav>
 
 <main>
 <header class="hero"><div class="inner">
   <h1>Builder LLP Playbook</h1>
   <p>How to set up and run a Limited Liability Partnership that builds duplex houses and earns commission on property sales, and how to keep tax low within the law.</p>
-  <div class="chips"><span class="chip">Construction + brokerage</span><span class="chip">Ghaziabad and Modinagar, UP</span><span class="chip">GST + Income tax + RERA</span><span class="chip">GDA rules and FAR</span><span class="chip">Tax year 2026-27</span></div>
+  <div class="chips"><span class="chip">Construction + brokerage</span><span class="chip">Ghaziabad and Modinagar, UP</span><span class="chip">GST + Income tax + RERA</span><span class="chip">GDA rules and FAR</span><span class="chip">JDA, theka, investors</span><span class="chip">Tax year 2026-27</span></div>
 </div></header>
 <div class="inner">
 
@@ -577,7 +581,7 @@ footer{margin-top:50px;padding-top:20px;border-top:1px solid var(--line);color:v
 <h2><span class="num">9</span>Launch roadmap</h2>
 <p class="lead">Follow this order. Skipping step 1 or 3 is how most builders get stuck.</p>
 <ol class="steps">
-<li><b>Week 1: Meet your CA and CS</b><span>Bring Section 13. Fix the structure, partners and salary plan.</span></li>
+<li><b>Week 1: Meet your CA and CS</b><span>Bring Section 16. Fix the structure, partners and salary plan.</span></li>
 <li><b>Week 1 to 2: Incorporate</b><span>DSC, name, FiLLiP, agreement, PAN, TAN, bank account.</span></li>
 <li><b>Week 2 to 4: Land title search</b><span>A lawyer checks ownership, loans and land use before you pay anything.</span></li>
 <li><b>Week 3: Register for GST, set up accounts</b><span>Accounting software, vendor checklist (PAN, GST number, bank detail).</span></li>
@@ -847,9 +851,213 @@ footer{margin-top:50px;padding-top:20px;border-top:1px solid var(--line);color:v
 </ol></div>
 </section>
 
-<!-- 13 FAQ -->
+<!-- 13 DEALS -->
+<section id="deals">
+<h2><span class="num">13</span>Joint ventures and JDAs: using other people's land</h2>
+<p class="lead">You do not have to buy every plot. Landowners can bring the land and you bring the building. Here is how each deal moves money and tax.</p>
+
+<h3>13.1 Four ways to get a plot to build on</h3>
+<div class="grid">
+<div class="card"><span class="ico">&#128176;</span><h4>1. Buy the plot</h4><p class="small">You pay full price and stamp duty. All profit is yours. Needs the most cash.</p></div>
+<div class="card"><span class="ico">&#127969;</span><h4>2. JDA, area sharing</h4><p class="small">Landowner gives the plot. You build. Built floors are split, for example 40% landowner and 60% you. Each sells its own share.</p></div>
+<div class="card"><span class="ico">&#128201;</span><h4>3. JDA, revenue sharing</h4><p class="small">You sell everything. Landowner gets a fixed percent of sale money. Cleaner for buyers, riskier for the landowner.</p></div>
+<div class="card"><span class="ico">&#129309;</span><h4>4. Joint venture with a partner</h4><p class="small">Another builder or investor joins for a share of profit. Either inside your LLP or a separate project LLP (see section 15).</p></div>
+</div>
+
+<h3>13.2 How much better is a JDA? Try it</h3>
+<div class="calc" id="jdacalc">
+<label>Plot market value <output id="jo-l"></output></label><input type="range" id="j-l" min="20" max="300" step="5" value="80">
+<label>Construction cost <output id="jo-c"></output></label><input type="range" id="j-c" min="30" max="400" step="5" value="100">
+<label>Total sale value of all floors <output id="jo-s"></output></label><input type="range" id="j-s" min="60" max="900" step="5" value="240">
+<label>Landowner's share of built area <output id="jo-p"></output></label><input type="range" id="j-p" min="10" max="70" step="1" value="40">
+<div class="bars">
+<div class="bar"><span>Cash you put in (buy)</span><div class="tr"><div class="fl" id="jb1" style="background:#6366f1"></div></div><span class="v" id="jv1"></span></div>
+<div class="bar"><span>Cash you put in (JDA)</span><div class="tr"><div class="fl" id="jb2" style="background:var(--brand2)"></div></div><span class="v" id="jv2"></span></div>
+<div class="bar"><span>Your profit (buy)</span><div class="tr"><div class="fl" id="jb3" style="background:#6366f1"></div></div><span class="v" id="jv3"></span></div>
+<div class="bar"><span>Your profit (JDA)</span><div class="tr"><div class="fl" id="jb4" style="background:var(--brand2)"></div></div><span class="v" id="jv4"></span></div>
+</div>
+<div class="kv" id="j-kv"></div>
+<div class="save" id="j-sum"></div>
+<p class="small" style="color:var(--muted);margin:10px 0 0">Before GST, stamp duty, interest and tax, to show the idea only. Amounts in lakh rupees.</p>
+</div>
+<div class="note tip"><b class="t">The fair share rule</b>The landowner's fair share of the built area is roughly <b>land value &divide; total sale value</b>. In the default example that is 80 &divide; 240 = 33%. If the landowner asks for more, your return drops. If less, they are taking a risk for you.</div>
+
+<h3>13.3 Money and tax flow in an area-sharing JDA</h3>
+<div class="tw" style="padding:10px"><svg viewBox="0 0 700 270" style="width:100%;min-width:640px;height:auto" role="img" aria-label="Flow of land, flats and tax in an area sharing JDA">
+<defs><marker id="arj" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--muted)"/></marker></defs>
+<rect x="10" y="90" width="150" height="70" rx="12" style="fill:var(--soft);stroke:var(--line)"/><text x="85" y="120" text-anchor="middle" style="fill:var(--ink);font-size:14px;font-weight:700">Landowner</text><text x="85" y="140" text-anchor="middle" style="fill:var(--muted);font-size:12px">gives plot</text>
+<rect x="270" y="90" width="150" height="70" rx="12" style="fill:var(--brand);stroke:var(--brand)"/><text x="345" y="120" text-anchor="middle" style="fill:#fff;font-size:14px;font-weight:700">Your LLP</text><text x="345" y="140" text-anchor="middle" style="fill:#cfe6e2;font-size:12px">builds, pays cost</text>
+<rect x="530" y="10" width="160" height="70" rx="12" style="fill:var(--tipbg);stroke:var(--tip)"/><text x="610" y="40" text-anchor="middle" style="fill:var(--ink);font-size:14px;font-weight:700">Landowner's floors</text><text x="610" y="60" text-anchor="middle" style="fill:var(--muted);font-size:12px">e.g. 40% of area</text>
+<rect x="530" y="170" width="160" height="70" rx="12" style="fill:var(--tipbg);stroke:var(--tip)"/><text x="610" y="200" text-anchor="middle" style="fill:var(--ink);font-size:14px;font-weight:700">Your floors</text><text x="610" y="220" text-anchor="middle" style="fill:var(--muted);font-size:12px">e.g. 60% of area, you sell</text>
+<line x1="160" y1="125" x2="268" y2="125" style="stroke:var(--muted);stroke-width:2" marker-end="url(#arj)"/><text x="214" y="115" text-anchor="middle" style="fill:var(--muted);font-size:11px">development right</text>
+<line x1="420" y1="105" x2="528" y2="55" style="stroke:var(--muted);stroke-width:2" marker-end="url(#arj)"/>
+<line x1="420" y1="145" x2="528" y2="195" style="stroke:var(--muted);stroke-width:2" marker-end="url(#arj)"/>
+<text x="10" y="200" style="fill:var(--warn);font-size:12px;font-weight:700">Landowner tax: capital gains</text><text x="10" y="216" style="fill:var(--muted);font-size:11px">in the year the completion</text><text x="10" y="230" style="fill:var(--muted);font-size:11px">certificate is issued</text>
+<text x="270" y="200" style="fill:var(--warn);font-size:12px;font-weight:700">Your GST: 18% reverse charge</text><text x="270" y="216" style="fill:var(--muted);font-size:11px">on the development right (unsold</text><text x="270" y="230" style="fill:var(--muted);font-size:11px">units at completion), plus 5% on sales</text>
+</svg></div>
+
+<ol class="steps">
+<li><b>Agreement and registration</b><span>Write a JDA with: share of area, which floors each gets, time limit to finish, penalty for delay, who pays what approval cost, what happens if GDA refuses the map. Register it. Pay stamp duty as UP rules require. <span class="ca">ASK lawyer</span></span></li>
+<li><b>Landowner's income tax</b><span>For an individual or HUF, the capital gain is taxed in the year the completion certificate is issued, not when the agreement is signed. The gain is the value of the share of built area received. If they sell the share before the certificate, tax comes earlier. (Old section 45(5A), re-enacted in the 2025 Act as sections 67(14) to (16) per one commentary.) <span class="ca">ASK CA for the current section</span></span></li>
+<li><b>TDS:</b><span>If you pay the landowner money, deduct <b>10% TDS</b> on that cash (old section 194-IC). Share of built area given as flats is generally outside this rule. <span class="ca">ASK CA</span></span></li>
+<li><b>GST on the development right</b><span>The landowner supplies "development rights" to you. You pay <b>18% on a reverse charge basis</b> (you pay it to the government, not to the landowner), due at the completion certificate or first occupation. Relief: units you sell <b>before</b> completion with 5% GST are not charged again. Court rulings conflict (Patna High Court says taxable, another High Court said not), so this is a live risk. <span class="ca">ASK CA</span></span></li>
+<li><b>GST on the landowner's flats</b><span>You give the landowner finished floors. That is a supply by you, valued like the price you charge others. Before the completion certificate it is treated like a normal under-construction sale at 5%. After it, no GST. <span class="ca">ASK CA</span></span></li>
+<li><b>Your own sales</b><span>Sell your share as usual. 5% GST before completion with no input credit, or none after the certificate.</span></li>
+</ol>
+
+<h3>13.4 Area sharing or revenue sharing?</h3>
+<div class="tw"><table>
+<tr><th></th><th>Area sharing</th><th>Revenue sharing</th></tr>
+<tr><td>Landowner gets</td><td>Actual floors</td><td>Fixed percent of sale money</td></tr>
+<tr><td>Who sells</td><td>Each sells their own</td><td>You sell all</td></tr>
+<tr><td>Landowner's tax</td><td>Gain at completion certificate year (if individual or HUF)</td><td>Monetary receipts, TDS 10%, timing and treatment to confirm</td></tr>
+<tr><td>Your risk</td><td>Unsold floors stay with you</td><td>Landowner exposed to your selling price</td></tr>
+<tr><td>Cash flow</td><td>You hold floors until sold</td><td>Money flows to both as buyers pay</td></tr>
+<tr><td>GST position</td><td>Development right at 18% reverse charge, landowner flats at 5% before CC</td><td>Development right still the base, valuation questions</td></tr>
+</table></div>
+<div class="note warn"><b class="t">Plot owner in a samiti colony</b>If the plot sits in a cooperative society colony, check whether the owner can legally hand it to you: samiti permission, transfer rules, power of attorney limits, and whether the layout allows more than one unit. Never build on a plot where the deed is only a society membership slip. <span class="ca">ASK lawyer</span></div>
+
+<h3>13.5 Do and do not</h3>
+<div class="cmp">
+<div class="card" style="border-top-color:var(--tip)"><h4>Do</h4><ul class="small" style="margin:0"><li>Register the JDA and fix a completion date</li><li>Get a power of attorney only for specific acts, with limits</li><li>Open a project bank account</li><li>Fix GST and TDS roles in the agreement</li><li>Keep the plot title clean before you spend</li></ul></div>
+<div class="card" style="border-top-color:var(--bad)"><h4>Do not</h4><ul class="small" style="margin:0"><li>Sign only a handshake or notarised paper</li><li>Pay the landowner "cash on the side"</li><li>Sell the landowner's floors without written authority</li><li>Take a general power of attorney with unlimited rights</li><li>Start building before the map is sanctioned</li></ul></div>
+</div>
+</section>
+
+<!-- 14 THEKA -->
+<section id="theka">
+<h2><span class="num">14</span>Theka: building for someone else, with material</h2>
+<p class="lead">A theka (contract) means the plot owner keeps the land and the profit, and pays you to build. Less capital, less risk, less profit, and a different GST.</p>
+
+<div class="grid">
+<div class="card"><span class="ico">&#127959;</span><h4>Theka with material</h4><p class="small">You supply material and labour for one price. In GST this is a <b>works contract</b>.</p></div>
+<div class="card"><span class="ico">&#128119;</span><h4>Labour only theka</h4><p class="small">Owner buys all material. You supply workers. Can be GST exempt for a single house, only if you supply no material at all.</p></div>
+<div class="card"><span class="ico">&#128221;</span><h4>Item rate or cost plus</h4><p class="small">Item rate: fixed price per item of work. Cost plus: you bill actual cost plus a fee, usually 8% to 15% (negotiated).</p></div>
+</div>
+
+<h3>14.1 How the money moves</h3>
+<div class="tw" style="padding:10px"><svg viewBox="0 0 700 220" style="width:100%;min-width:640px;height:auto" role="img" aria-label="Money flow for a theka with material">
+<defs><marker id="ar2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--muted)"/></marker></defs>
+<rect x="10" y="75" width="140" height="70" rx="12" style="fill:var(--soft);stroke:var(--line)"/><text x="80" y="105" text-anchor="middle" style="fill:var(--ink);font-size:14px;font-weight:700">Plot owner</text><text x="80" y="125" text-anchor="middle" style="fill:var(--muted);font-size:12px">pays in stages</text>
+<rect x="280" y="75" width="140" height="70" rx="12" style="fill:var(--brand);stroke:var(--brand)"/><text x="350" y="105" text-anchor="middle" style="fill:#fff;font-size:14px;font-weight:700">Your LLP</text><text x="350" y="125" text-anchor="middle" style="fill:#cfe6e2;font-size:12px">contract price + 18% GST</text>
+<rect x="550" y="10" width="140" height="60" rx="12" style="fill:var(--tipbg);stroke:var(--tip)"/><text x="620" y="36" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-weight:700">Material vendors</text><text x="620" y="54" text-anchor="middle" style="fill:var(--muted);font-size:11px">GST bills = input credit</text>
+<rect x="550" y="150" width="140" height="60" rx="12" style="fill:var(--warnbg);stroke:var(--warn)"/><text x="620" y="176" text-anchor="middle" style="fill:var(--ink);font-size:13px;font-weight:700">Labour, supervision</text><text x="620" y="194" text-anchor="middle" style="fill:var(--muted);font-size:11px">wages, TDS if needed</text>
+<line x1="150" y1="110" x2="278" y2="110" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ar2)"/>
+<line x1="420" y1="95" x2="548" y2="45" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ar2)"/>
+<line x1="420" y1="125" x2="548" y2="175" style="stroke:var(--muted);stroke-width:2" marker-end="url(#ar2)"/>
+<text x="214" y="100" text-anchor="middle" style="fill:var(--muted);font-size:11px">stage bills</text>
+</svg></div>
+
+<h3>14.2 GST on theka</h3>
+<div class="tw"><table>
+<tr><th>Case</th><th>GST</th><th>Input credit for you</th></tr>
+<tr><td>You supply material and labour (works contract), any residential, commercial or government building</td><td>18% on the whole contract value</td><td>Yes, on your material and services. Cement is also 18% now</td></tr>
+<tr><td>Labour only, single residential unit, owner buys every item of material</td><td>Exempt</td><td>Not applicable</td></tr>
+<tr><td>Labour bill plus a "separate" material bill, but linked</td><td>May be treated as one works contract at 18%</td><td>Yes</td></tr>
+<tr><td>Turnover below the GST limit (about ₹20 lakh services)</td><td>No registration needed</td><td>No credit</td></tr>
+</table></div>
+<div class="note warn"><b class="t">Even small material kills the exemption</b>The "pure labour" exemption is strict. Some rulings say even a little material supplied by the contractor makes the whole job a works contract at 18%. Keep the two options clean: either labour only with the owner buying everything, or a proper works contract. <span class="ca">ASK CA</span></div>
+<div class="note tip"><b class="t">Why owners pay more GST on a theka than on a ready house</b>A buyer of an under-construction flat pays 5% (and nothing after completion). A plot owner who hires you with material pays 18% on the contract. That is a real price gap for them. It helps you sell finished duplexes instead of only doing theka, and it is one more reason to compare the two routes in your numbers.</div>
+
+<h3>14.3 TDS and tax on theka income</h3>
+<ul>
+<li><b>If the owner is a company, LLP or firm:</b> they deduct TDS under 194C (1% on individual or HUF contractors, 2% on others), when payments cross the threshold. Check certificates of lower deduction.</li>
+<li><b>If the owner is an individual building a house to live in:</b> generally no TDS is required from them. <span class="ca">ASK CA</span></li>
+<li><b>Your income:</b> the contract profit is business income of the LLP, taxed at 30% (31.2% with cess) on the LLP's profit, after partner salary and interest. Profit is normally recognised as work progresses (stage of completion), not only at the end. <span class="ca">ASK CA</span></li>
+<li><b>Your own TDS duties:</b> when you hire sub-contractors, deduct 194C (1% or 2%) once their bills cross the threshold. A sub-contractor with no PAN gets 20%.</li>
+</ul>
+
+<h3>14.4 Theka versus building to sell</h3>
+<div class="tw"><table>
+<tr><th></th><th>Theka</th><th>Build and sell</th></tr>
+<tr><td>Capital needed</td><td>Low (working capital only)</td><td>High (land plus cost)</td></tr>
+<tr><td>Typical margin</td><td>Lower, steady</td><td>Higher, with price and sale risk</td></tr>
+<tr><td>GST for customer</td><td>18% on contract</td><td>5% before CC, 0% after</td></tr>
+<tr><td>Market risk</td><td>None, owner carries it</td><td>You carry unsold stock</td></tr>
+<tr><td>Cash risk</td><td>Collection from owner</td><td>Collection from many buyers</td></tr>
+<tr><td>Best use</td><td>Learn, build a name, use idle teams</td><td>Scale and profit</td></tr>
+</table></div>
+<div class="note ask"><b class="t">Ask your CA</b>Whether a single duplex built under theka for a plot owner counts as a "residential complex" (it normally does not, but check), and how to bill material so the vendor GST bills match the contract.</div>
+</section>
+
+<!-- 15 INVESTORS -->
+<section id="investors">
+<h2><span class="num">15</span>Investors and project-wise partners</h2>
+<p class="lead">You want someone to fund one project and share the profit of that project only, not of the whole firm. This is possible, but how you build it decides your legal and tax risk.</p>
+
+<div class="note warn"><b class="t">The one rule that matters</b>An LLP is taxed as one firm and one set of books. The law lets partners agree any profit ratio they like, but it does not give you project-wise tax. For example, minimum alternate tax is worked out on the whole LLP's income, not project by project. So project-wise shares are an <b>agreement inside one tax body</b>, not separate bodies.</div>
+
+<h3>15.1 Five ways to bring in a project investor</h3>
+<div class="tw"><table>
+<tr><th>Way</th><th>How it works</th><th>Tax on investor</th><th>Watch out</th></tr>
+<tr><td><b>A. Separate LLP for the project</b></td><td>New LLP, you and the investor are partners, own PAN, GST, bank account</td><td>Profit share exempt in their hands. Salary and interest taxed</td><td>Extra filings, audit limits, setup cost. Cleanest ring-fence</td></tr>
+<tr><td><b>B. Same LLP, project-wise profit rule</b></td><td>LLP agreement says investor gets X% of profit of Project 1 only</td><td>Same as above</td><td>Messy accounts, disputes, one tax return, and unclear if the tax authority accepts it. Draft with great care</td></tr>
+<tr><td><b>C. Loan from the investor</b></td><td>Fixed interest or fixed fee, repaid at the end. No profit sharing</td><td>Interest is taxed at their slab. You deduct TDS (194A if not a partner, 194T if a partner)</td><td>You keep all upside, you pay interest even if profit is low</td></tr>
+<tr><td><b>D. Contractual joint venture</b></td><td>Signed agreement: investor gives money, shares profit of one project. No new entity</td><td>Can be treated as an association of persons, taxed in their own way</td><td>Weak legal protection, unclear who owns what. Needs a lawyer</td></tr>
+<tr><td><b>E. Another builder as co-developer</b></td><td>Co-owners or a JV LLP with defined roles and share</td><td>Depends on form</td><td>Work split, who signs RERA and GST, exit terms</td></tr>
+</table></div>
+<div class="note tip"><b class="t">Default recommendation</b>For one investor on one project: a <b>separate project LLP</b> (A) or a <b>plain loan</b> (C). Use (B) only if your CA and lawyer agree in writing. Your main LLP can itself be a partner in the project LLP (an LLP may be a partner of another LLP). <span class="ca">ASK CA and lawyer</span></div>
+
+<h3>15.2 Where the money goes: from sale to the investor's pocket</h3>
+<div class="tw" style="padding:10px"><svg viewBox="0 0 700 150" style="width:100%;min-width:660px;height:auto" role="img" aria-label="Cash waterfall in a project LLP">
+<defs><marker id="ar3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--muted)"/></marker></defs>
+<g style="font-size:12px;font-weight:700">
+<rect x="5" y="40" width="105" height="60" rx="10" style="fill:var(--soft);stroke:var(--line)"/><text x="57" y="67" text-anchor="middle" style="fill:var(--ink)">Sale money</text><text x="57" y="85" text-anchor="middle" style="fill:var(--muted);font-weight:400">from buyers</text>
+<rect x="135" y="40" width="105" height="60" rx="10" style="fill:var(--soft);stroke:var(--line)"/><text x="187" y="67" text-anchor="middle" style="fill:var(--ink)">Costs, GST</text><text x="187" y="85" text-anchor="middle" style="fill:var(--muted);font-weight:400">paid out</text>
+<rect x="265" y="40" width="105" height="60" rx="10" style="fill:var(--soft);stroke:var(--line)"/><text x="317" y="67" text-anchor="middle" style="fill:var(--ink)">Profit</text><text x="317" y="85" text-anchor="middle" style="fill:var(--muted);font-weight:400">of the LLP</text>
+<rect x="395" y="40" width="105" height="60" rx="10" style="fill:var(--warnbg);stroke:var(--warn)"/><text x="447" y="62" text-anchor="middle" style="fill:var(--ink)">Salary and</text><text x="447" y="76" text-anchor="middle" style="fill:var(--ink)">interest</text><text x="447" y="92" text-anchor="middle" style="fill:var(--muted);font-weight:400">TDS 194T</text>
+<rect x="525" y="40" width="80" height="60" rx="10" style="fill:var(--badbg);stroke:var(--bad)"/><text x="565" y="67" text-anchor="middle" style="fill:var(--ink)">LLP tax</text><text x="565" y="85" text-anchor="middle" style="fill:var(--muted);font-weight:400">31.2%</text>
+<rect x="625" y="40" width="72" height="60" rx="10" style="fill:var(--tipbg);stroke:var(--tip)"/><text x="661" y="62" text-anchor="middle" style="fill:var(--ink)">Profit share</text><text x="661" y="80" text-anchor="middle" style="fill:var(--muted);font-weight:400">exempt</text>
+</g>
+<g style="stroke:var(--muted);stroke-width:2"><line x1="110" y1="70" x2="133" y2="70" marker-end="url(#ar3)"/><line x1="240" y1="70" x2="263" y2="70" marker-end="url(#ar3)"/><line x1="370" y1="70" x2="393" y2="70" marker-end="url(#ar3)"/><line x1="500" y1="70" x2="523" y2="70" marker-end="url(#ar3)"/><line x1="605" y1="70" x2="623" y2="70" marker-end="url(#ar3)"/></g>
+</svg></div>
+<p class="small" style="color:var(--muted)">Profit share already taxed in the LLP is exempt for the partner. Partner salary is cut from LLP profit first, so it lowers LLP tax, but it is taxed in the partner's own hands.</p>
+
+<h3>15.3 Compare partner and loan routes</h3>
+<div class="calc" id="invcalc">
+<label>Project profit before partner pay <output id="io-p"></output></label><input type="range" id="i-p" min="10" max="200" step="1" value="60">
+<label>Investor money <output id="io-c"></output></label><input type="range" id="i-c" min="5" max="150" step="1" value="40">
+<label>Investor's profit share (partner route) <output id="io-s"></output></label><input type="range" id="i-s" min="5" max="60" step="1" value="30">
+<label>Loan interest rate a year (loan route) <output id="io-r"></output></label><input type="range" id="i-r" min="8" max="30" step="1" value="18">
+<label>Project length (loan route) <output id="io-m"></output></label><input type="range" id="i-m" min="6" max="36" step="1" value="18">
+<div class="bars">
+<div class="bar"><span>Investor (partner)</span><div class="tr"><div class="fl" id="ib1" style="background:#6366f1"></div></div><span class="v" id="iv1"></span></div>
+<div class="bar"><span>You (partner)</span><div class="tr"><div class="fl" id="ib2" style="background:var(--brand2)"></div></div><span class="v" id="iv2"></span></div>
+<div class="bar"><span>Investor (loan)</span><div class="tr"><div class="fl" id="ib3" style="background:#6366f1"></div></div><span class="v" id="iv3"></span></div>
+<div class="bar"><span>You (loan)</span><div class="tr"><div class="fl" id="ib4" style="background:var(--brand2)"></div></div><span class="v" id="iv4"></span></div>
+</div>
+<div class="kv" id="i-kv"></div>
+<div class="save" id="i-sum"></div>
+<p class="small" style="color:var(--muted);margin:10px 0 0">Assumes the working partners' salary is the maximum allowed under the partner pay limit, LLP tax at 31.2% (higher with surcharge above ₹1 crore), and no personal tax on your salary. "You" means all working partners together. Estimate only, in lakh rupees.</p>
+</div>
+<div class="note tip"><b class="t">What investors will push back on</b>In the partner route, working partners' salary is paid <b>before</b> the investor's share. A large salary plan shrinks the investor's slice. Expect them to ask for a cap on partner pay, or a fixed minimum return. Put whatever you agree in the LLP agreement.</div>
+
+<h3>15.4 Rules for investors</h3>
+<ul>
+<li><b>Written agreement, always:</b> amount, share, what happens if the project is late or loses money, exit date, how profit is shown and paid, and who decides what.</li>
+<li><b>Bank only:</b> investor money enters and leaves by bank transfer, recorded in the books.</li>
+<li><b>Admission and exit:</b> a partner joining or leaving mid project can trigger tax questions (capital gains, revaluation of assets). Plan the entry before the first rupee. <span class="ca">ASK CA</span></li>
+<li><b>Interest to partners:</b> deductible only up to 12% simple a year, and only if the LLP agreement allows it. TDS under 194T applies when it crosses the limit.</li>
+<li><b>Do not run a scheme:</b> pooling money from many outsiders for a share of profit, with you managing it and them having no say, can be a Collective Investment Scheme under SEBI law. That is a regulated activity. Keep investors few, named, informed, and with real rights in the agreement. <span class="ca">ASK securities lawyer before you take money from more than a handful of people</span></li>
+<li><b>Buyers' booking money is not investment.</b> It follows RERA and GST rules and cannot be spent as profit before it is earned.</li>
+</ul>
+
+<div class="note ask"><b class="t">Questions to add to your CA / lawyer list</b>
+<ol style="margin:6px 0 0">
+<li>For a JDA with an individual landowner, who pays GST on development rights and when, given the conflicting court rulings?</li>
+<li>Can a project-wise profit ratio be written into one LLP agreement, and will the tax authority respect it?</li>
+<li>Is a separate LLP per project cheaper overall than one LLP with a project-wise ratio?</li>
+<li>Can my LLP be a partner in the project LLP, and what filings does that add?</li>
+<li>How is a partner's mid-project admission or exit taxed?</li>
+<li>When does taking money from several investors become a Collective Investment Scheme?</li>
+<li>Does the landowner's TDS under 194-IC apply only to cash, and what applies to flats given?</li>
+<li>For theka with material, what exact GST rate and invoice format for a single duplex?</li>
+</ol></div>
+</section>
+
+<!-- 16 FAQ -->
 <section id="faq">
-<h2><span class="num">13</span>50 questions for your CA / CS</h2>
+<h2><span class="num">16</span>50 questions for your CA / CS</h2>
 <p class="lead">Each shows a working answer and the point to confirm. Tap to open. Search or filter by topic.</p>
 <div class="fq"><input id="fs" type="search" placeholder="Search questions, e.g. GST, partner, cash"></div>
 <div class="fq" id="ftabs"></div>
@@ -860,7 +1068,7 @@ footer{margin-top:50px;padding-top:20px;border-top:1px solid var(--line);color:v
 
 <!-- 11 SOURCES -->
 <section id="sources">
-<h2><span class="num">14</span>Sources and limits</h2>
+<h2><span class="num">17</span>Sources and limits</h2>
 <p class="lead">Written 18 December 2026 from the sources below. Most are professional commentary, not the law itself.</p>
 <ul class="src">
 <li><a href="https://www.gstcouncil.gov.in/sites/default/files/2024-02/faq-real-estate-sector.pdf">GST Council: FAQ on real estate sector</a></li>
@@ -882,6 +1090,13 @@ footer{margin-top:50px;padding-top:20px;border-top:1px solid var(--line);color:v
 <li><a href="https://invest.up.gov.in/wp-content/uploads/2026/08/Model_Building_Byla_250826.pdf">Government of UP: Model Building Byelaws and Zoning Regulations for Development Authorities, 2025 (official text, FAR, setbacks, completion certificate)</a></li>
 <li><a href="https://www.indiacode.nic.in/bitstream/123456789/10587/3/11of1973_english.pdf">UP Urban Planning and Development Act 1973 (Section 15-A)</a></li>
 <li><a href="https://www.constructionworld.in/policy-updates-and-economic-news/ghaziabad-development-authority-approves-master-plan-2031/62133">Construction World: GDA Master Plan 2031</a></li>
+<li><a href="https://www.incometaxindia.gov.in/w/joint-development-agreements-jda-">Income Tax Department: joint development agreements</a></li>
+<li><a href="https://taxmann.com/post/blog/decoding-gst-implications-on-joint-development-agreements-jdas">Taxmann: GST on joint development agreements</a></li>
+<li><a href="https://www.taxmann.com/post/blog/blog-hc-gst-demand-on-landowner-unsustainable-in-jda-cases/">Taxmann: High Court on GST demand on landowner in JDA</a></li>
+<li><a href="https://cleartax.in/s/gst-joint-development-agreement-jda">ClearTax: GST on joint development agreement</a></li>
+<li><a href="https://taxguru.in/goods-and-service-tax/gst-single-residential-unit-construction.html">TaxGuru: GST on single residential unit construction</a></li>
+<li><a href="https://lakshmisri.com/insights/articles/section-194t-a-new-compliance-frontier-for-partnership-firms-and-llps">Lakshmikumaran and Sridharan: section 194T for firms and LLPs</a></li>
+<li><a href="https://www.sebi.gov.in/acts/cisreg.html">SEBI: Collective Investment Schemes Regulations</a></li>
 <li><a href="https://www.therealtytoday.com/news/news/ghaziabad-gda-files-fir-against-developer-over-flat-handover-without-completion-certificate">Realty Today: GDA FIR over handover without completion certificate</a></li>
 </ul>
 <div class="note warn"><b class="t">Limits of this page</b>This is learning material, not legal, tax or investment advice. Rates, thresholds and section numbers change often and the 2025 Act renumbered most income tax sections. Confirm every <span class="ca">ASK CA</span> item and the section numbers on the official Income Tax Department and GST Council sites before acting.</div>
@@ -1028,6 +1243,46 @@ function run(){
   '<text x="'+(x0+pw/2)+'" y="'+(y0+ph+16)+'" text-anchor="middle" style="fill:var(--muted);font-size:11px">Road side (front setback '+fr+' m at the bottom edge)</text></svg>';
 }
 ['f-w','f-d','f-r','f-c'].forEach(i=>$(i).addEventListener('input',run));run();
+})();
+
+/* JDA calculator */
+(function(){
+const $=id=>document.getElementById(id);
+function run(){
+ const l=+$('j-l').value,c=+$('j-c').value,sv=+$('j-s').value,p=+$('j-p').value/100;
+ $('jo-l').textContent=l+' L';$('jo-c').textContent=c+' L';$('jo-s').textContent=sv+' L';$('jo-p').textContent=Math.round(p*100)+'%';
+ const cb=l+c,pb=sv-l-c,cj=c,pj=sv*(1-p)-c;
+ const top=Math.max(cb,cj,Math.abs(pb),Math.abs(pj),1);
+ const set=(i,v)=>{$('jb'+i).style.width=Math.min(100,Math.abs(v)/top*100)+'%';$('jv'+i).textContent=Math.round(v)+' L'};
+ set(1,cb);set(2,cj);set(3,pb);set(4,pj);
+ const roi=(a,b)=>b>0?Math.round(a/b*100)+'%':'n/a';
+ $('j-kv').innerHTML='<div>Return on cash (buy)<b>'+roi(pb,cb)+'</b></div><div>Return on cash (JDA)<b>'+roi(pj,cj)+'</b></div><div>Landowner receives<b>'+Math.round(sv*p)+' L</b></div><div>Fair share (land / sales)<b>'+Math.round(l/sv*100)+'%</b></div>';
+ const d=pj-pb;
+ $('j-sum').innerHTML=(d>=0?'JDA earns you <b>'+Math.round(d)+' L more</b>':'JDA earns you <b>'+Math.round(-d)+' L less</b>')+' than buying, and needs <b>'+Math.round(cb-cj)+' L less cash</b>.';
+}
+['j-l','j-c','j-s','j-p'].forEach(i=>$(i).addEventListener('input',run));run();
+})();
+/* Investor calculator */
+(function(){
+const $=id=>document.getElementById(id);
+function run(){
+ const P=+$('i-p').value,C=+$('i-c').value,S=+$('i-s').value/100,R=+$('i-r').value/100,M=+$('i-m').value;
+ $('io-p').textContent=P+' L';$('io-c').textContent=C+' L';$('io-s').textContent=Math.round(S*100)+'%';$('io-r').textContent=Math.round(R*100)+'%';$('io-m').textContent=M+' months';
+ /* partner route */
+ const sal=salary(P),tx=Math.max(0,P-sal),tax=llpTax(tx),res=Math.max(0,tx-tax);
+ const invP=S*res,youP=sal+(1-S)*res;
+ /* loan route */
+ const intr=C*R*M/12,bp=Math.max(0,P-intr),sal2=salary(bp),tx2=Math.max(0,bp-sal2),tax2=llpTax(tx2),res2=Math.max(0,tx2-tax2);
+ const youL=sal2+res2,invL=intr;
+ const top=Math.max(invP,youP,invL,youL,1);
+ const set=(i,v)=>{$('ib'+i).style.width=Math.min(100,v/top*100)+'%';$('iv'+i).textContent=v.toFixed(1)+' L'};
+ set(1,invP);set(2,youP);set(3,invL);set(4,youL);
+ const rr=(a)=>C>0?Math.round(a/C*100)+'%':'n/a';
+ $('i-kv').innerHTML='<div>Investor return (partner)<b>'+rr(invP)+'</b></div><div>Investor return (loan, pre-tax)<b>'+rr(invL)+'</b></div><div>LLP tax (partner route)<b>'+tax.toFixed(1)+' L</b></div><div>LLP tax (loan route)<b>'+tax2.toFixed(1)+' L</b></div>';
+ const diff=youL-youP;
+ $('i-sum').innerHTML=diff>=0?'The <b>loan route</b> leaves you <b>'+diff.toFixed(1)+' L more</b>, and the investor gets '+invL.toFixed(1)+' L against '+invP.toFixed(1)+' L as partner.':'The <b>partner route</b> leaves you <b>'+(-diff).toFixed(1)+' L more</b>, and the investor gets '+invP.toFixed(1)+' L against '+invL.toFixed(1)+' L as lender.';
+}
+['i-p','i-c','i-s','i-r','i-m'].forEach(i=>$(i).addEventListener('input',run));run();
 })();
 
 addEventListener('beforeprint',()=>document.querySelectorAll('details.qa').forEach(d=>d.open=true));
